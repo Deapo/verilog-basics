@@ -17,7 +17,16 @@ All tools come from OSS CAD Suite:
 - Icarus Verilog <14.0> (simulation)
 - GTKWave (waveform viewer)
 
-## Roadmap
+##### How to run
+Simulate the full adder:
+
+```
+iverilog -o fa_tb.vvp rtl/full_adder.v tb/full_adder_tb.v
+vvp fa_tb.vvp
+gtkwave full_adder.vcd
+```
+
+###### Roadmap
 - [ ] 4-bit ALU
 - [ ] 4-bit counter
 - [ ] UART transmitter
