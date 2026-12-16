@@ -26,8 +26,17 @@ vvp fa_tb.vvp
 gtkwave full_adder.vcd
 ```
 
+Run the self-checking ALU test (1280 cases):
+
+```
+iverilog -o alu_sc.vvp rtl/full_adder.v rtl/ripple_adder_4.v rtl/alu_4bit.v tb/alu_4bit_selfcheck_tb.v
+vvp alu_sc.vvp
+```
+Expected output: `PASS 1280/1280`
+
+
 ###### Roadmap
-- [ ] 4-bit ALU
+- [x] 4-bit ALU
 - [ ] 4-bit counter
 - [ ] UART transmitter
 - [ ] Yosys synthesis report
