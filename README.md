@@ -34,9 +34,15 @@ vvp alu_sc.vvp
 ```
 Expected output: `PASS 1280/1280`
 
+Run the counter:
+```
+iverilog -o cnt_tb.vvp rtl/counter_4bit.v tb/counter_4bit_tb.v
+vvp cnt_tb.vvp
+gtkwave counter_4bit.vcd
+```
 
 ###### Roadmap
 - [x] 4-bit ALU
-- [ ] 4-bit counter
+- [x] 4-bit counter
 - [ ] UART transmitter
 - [ ] Yosys synthesis report
